@@ -1,0 +1,86 @@
+/* Container */
+.container { max-width: 1000px; margin: 0 auto; padding: 20px; font-family: 'Segoe UI', sans-serif; }
+
+/* Form Styling */
+.form-box { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 40px; border-top: 5px solid #ffc107; }
+.form-box h2 { margin-top: 0; color: #333; }
+.input-group { display: flex; gap: 15px; margin-bottom: 15px; }
+input, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px; }
+textarea { resize: vertical; height: 80px; margin-bottom: 15px; }
+
+.file-group { margin-bottom: 15px; }
+.file-group label { display: block; font-weight: bold; margin-bottom: 5px; color: #555; }
+
+/* Buttons */
+.btn-group { display: flex; gap: 10px; }
+button { padding: 12px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; transition: 0.3s; }
+.btn-save { background: #222; color: white; flex: 1; }
+.btn-save:hover { background: #444; }
+.btn-cancel { background: #888; color: white; }
+
+/* Grid System */
+.section-title { margin-bottom: 20px; color: #444; border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 25px; }
+
+/* Product Card */
+.card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+
+/* Image */
+.card-img-box { height: 200px; background: #f9f9f9; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid #eee; }
+.card-img-box img { width: 100%; height: 100%; object-fit: cover; }
+.no-img { color: #aaa; font-weight: bold; }
+
+/* Body */
+.card-body { padding: 15px; }
+.card-body h3 { margin: 0 0 10px; font-size: 18px; color: #222; }
+.price { color: #27ae60; font-weight: bold; font-size: 20px; margin: 0 0 10px; }
+.desc { color: #666; font-size: 14px; margin-bottom: 15px; height: 40px; overflow: hidden; }
+
+/* Links & Actions */
+.pdf-link { display: block; color: #3498db; text-decoration: none; margin-bottom: 15px; font-size: 14px; }
+.pdf-link:hover { text-decoration: underline; }
+.no-pdf { display: block; color: #ccc; margin-bottom: 15px; font-size: 14px; }
+
+.card-actions { display: flex; gap: 10px; }
+.btn-edit { background: #3498db; color: white; flex: 1; padding: 8px; }
+.btn-delete { background: #e74c3c; color: white; flex: 1; padding: 8px; }
+
+/* Loading/Error */
+.loading { text-align: center; color: #555; }
+.error { text-align: center; color: red; }
+/* ... Purana code same rahega ... */
+
+/* 👇 Search Bar Styling */
+.search-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    font-size: 18px;
+    border: 2px solid #ffc107;
+    border-radius: 50px; /* Gol Shape */
+    outline: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.search-input:focus {
+    border-color: #e67e22;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* 👇 No Results Styling */
+.no-results {
+    grid-column: 1 / -1; /* Pure grid mein faila do */
+    text-align: center;
+    padding: 50px;
+    background: white;
+    border-radius: 10px;
+    border: 2px dashed #ccc;
+    color: #777;
+}
